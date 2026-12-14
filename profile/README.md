@@ -1,7 +1,7 @@
 # 🐝 PlanBee
 
 <p align="center">
-  <img <img width="1000" alt="Logo PlanBee" src="https://github.com/user-attachments/assets/ca3cc9a2-c96b-469b-b770-276485b81d5a" alt="PlanBee Logo" width="250">
+  <img <img alt="Logo PlanBee" src="https://github.com/user-attachments/assets/ca3cc9a2-c96b-469b-b770-276485b81d5a" alt="PlanBee Logo" width="250">
 </p>
 
 <p align="center">
@@ -87,7 +87,7 @@ Profissionais autônomos que trabalham com organização e planejamento de event
     <td align="center">
       <img <img alt="victor" src="https://github.com/user-attachments/assets/03b8612a-4a18-4ac9-b4e3-0411b79fe32d" width="120px" />
       <br/>
-      <strong>Nome 3</strong>
+      <strong> Victor Barros - Scrum Master e Dev </strong>
     </td>
     <td align="center">
       <img <img alt="isabelle" src="https://github.com/user-attachments/assets/7996e12a-140d-41bd-8150-aeddfcaf7d64" width="120px" />
